@@ -1,0 +1,343 @@
+/* Default Style */
+
+::selection {
+    color: #0A0A0A;
+    background-color: #94f0d4;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+}
+h1,h2,h3,h4,h5,h6{
+    font-weight: 600;
+    color: #000000;
+    font-family: "Vend Sans", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    margin-bottom: 0;
+}
+
+body {
+    background-color: #fff;
+}
+
+.px-100 {
+    padding: 0 100px;
+}
+
+/* Header Section Style */
+
+.menu-fxd {
+    transition: all 0.34s ease-in-out;
+}
+.menu-area{
+    z-index: 9;
+    transition: all 0.3s linear;
+}
+.logo{
+    padding: 32px 0;
+}
+.logo img{
+    width:125px;
+}
+.sidebar-toggle-icon{
+    display: none;
+    height: 24px;
+    width: 24px;
+    margin-left: auto;
+    padding-top: 5px;
+    cursor: pointer;
+}
+.line {
+    height: 2px;
+    width: 100%;
+    background-color: #000000;
+    margin-bottom: 6px;
+}
+.top-bars{
+    transform: rotate(45deg);
+    margin-top: 5px;
+}
+.middle-bars{
+    opacity: 0;
+}
+.bottom-bars {
+    transform: rotate(-45deg);
+    margin-top: -16px;
+}
+.toggle-item li{
+    display: inline-block;
+    margin: 0;
+}
+
+.toggle-item li a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 16px;
+    color: #888888;
+    font-weight: 500;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: all 0.2s ease-in-out;
+}
+.toggle-item li a::before {
+    display: block;
+    content: "";
+    clear: both;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    background-color: #F7C234;
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.2s ease-in-out;
+}
+.toggle-item li a.activa::before {
+    visibility: visible;
+    opacity: 1;
+}
+.toggle-item li a:hover,
+.toggle-item li a.activa {
+    color: #000;
+}
+.menu-area a.r-btn1 {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid #000;
+    background-color: #fff;
+    color: #000;
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+}
+.menu-area a.r-btn2 {
+    display: inline-block;
+    padding: 14px 24px;
+    color: #000;
+    font-weight: 500;
+    background-color: #F7C234;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+    transition: all 0.2s ease-in-out;
+}
+.menu-area a.r-btn1:hover {
+    box-shadow: 0 7px 10px rgba(0,0,0,0.4);
+    transform: translateY(-4px);
+}
+.menu-area a.r-btn2:hover {
+    box-shadow: 0 7px 10px rgba(0,0,0,0.3);
+    transform: translateY(-4px);
+}
+
+
+
+.menu-sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+	z-index: 99;
+    background-color: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+
+/* footer section  */
+
+.footer {
+    padding: 100px 0 60px;
+    background-color: #FF7F0D;
+    margin-right: 16px;
+    margin-left: 16px;
+    border-radius: 48px;
+}
+.footer-logo img {
+    max-width: 150px;
+    width: 100%;
+}
+.footer-logo h3 {
+    font-size: 28px;
+    color: #fff;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.footer-link {
+    margin-bottom: 30px;
+}
+.footer-link ul li {
+    display: inline-block;
+    margin-left: 24px;
+}
+.footer-address ul li {
+    display: block;
+    margin-bottom: 16px;
+}
+.adds{
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.footer-address ul li a,
+.footer-link ul li a {
+    display: inline-block;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: all 0.3s linear;
+}
+.footer-link ul li a:hover,
+.footer-address ul li a:hover{
+    color: #fff352;
+}
+.footer-address ul li a {
+    color: #fff352;
+}
+.footer-flx {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+.c-card {
+    margin-bottom: 16px;
+}
+.c-card img {
+    width: 50px;
+}
+.footer-end p {
+    font-size: 16px;
+    margin-bottom: 0;
+    color: #000;
+}
+
+
+
+/* Default CSS  */
+
+
+.animate__animated.animate__delay-100ms {
+    animation-delay: 0.1s;
+}
+
+.animate__animated.animate__delay-200ms {
+    animation-delay: 0.2s;
+}
+
+.animate__animated.animate__delay-300ms {
+    animation-delay: 0.3s;
+}
+
+.animate__animated.animate__delay-400ms {
+    animation-delay: 0.4s;
+}
+
+.animate__animated.animate__delay-500ms {
+    animation-delay: 0.5s;
+}
+
+.animate__animated.animate__delay-600ms {
+    animation-delay: 0.6s;
+}
+
+.animate__animated.animate__delay-700ms {
+    animation-delay: 0.7s;
+}
+
+.animate__animated.animate__delay-800ms {
+    animation-delay: 0.8s;
+}
+
+.animate__animated.animate__delay-900ms {
+    animation-delay: 0.9s;
+}
+
+.animate__animated.animate__delay-1s {
+    animation-delay: 1s;
+}
+
+.animate__animated.animate__delay-1200ms {
+    animation-delay: 1.2s;
+}
+
+.animate__animated.animate__delay-1400ms {
+    animation-delay: 1.4s;
+}
+
+.animate__animated.animate__delay-1600ms {
+    animation-delay: 1.6s;
+}
+
+
+
+
+/* Responsive  */
+
+
+@media all and (max-width: 991px){
+    .logo {
+        padding: 22px 0;
+    }
+    .logo img,
+    .sidebar-toggle-icon{
+        display: block;
+        position: relative;
+        z-index: 11;
+    }
+    .main-menu{
+        position: fixed;
+        left: -100%;
+        top: 0;
+        padding-top: 130px;
+        padding-bottom: 30px;
+        width: 100%;
+        border-radius: 0;
+        z-index: 9;
+        background-color: #fafafa;
+        transition: all 0.3s linear;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    .rightt{
+        left: 0;
+    }
+    .toggle-item li{
+        display: block;
+        margin: 0;
+    }
+    .toggle-item li a {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+    .bdr-r {
+        border-right: none;
+    }
+    .footer-logo {
+        border-right: none;
+    }
+    .footer-link ul li {
+        margin-left: 0;
+        margin-right: 24px;
+    }
+}
+@media all and (max-width: 767px){
+    .px-30 {
+        padding: 0 16px;
+    }
+}
+@media all and (max-width: 575px){
+    .footer-logo h3 {
+        font-size: 24px;
+    }
+}
